@@ -1,0 +1,6 @@
+@LibrarySOA.Gateway.API_HostAddress = http://localhost:5001
+
+GET {{LibrarySOA.Gateway.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

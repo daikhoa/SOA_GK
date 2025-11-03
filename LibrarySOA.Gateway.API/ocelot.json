@@ -1,0 +1,95 @@
+//{
+//  "Routes": [
+//    {
+//      "DownstreamPathTemplate": "/api/users/{everything}",
+//      "UpstreamPathTemplate": "/users/{everything}",
+//      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+//      "ServiceName": "UserService",
+//      "LoadBalancerOptions": {
+//        "Type": "RoundRobin"
+//      },
+//      "DownstreamHostAndPorts": [
+//        {
+//          "Host": "localhost",
+//          "Port": 7252
+//        }
+//      ],
+//      "DownstreamScheme": "https"
+//    },
+//    {
+//      "DownstreamPathTemplate": "/api/Book/{everything}",
+//      "UpstreamPathTemplate": "/Book/{everything}",
+//      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+//      "ServiceName": "BookService",
+//      "LoadBalancerOptions": {
+//        "Type": "RoundRobin"
+//      },
+//      "DownstreamScheme": "https"
+//    },
+//    {
+//      "DownstreamPathTemplate": "/api/borrows/{everything}",
+//      "UpstreamPathTemplate": "/borrows/{everything}",
+//      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+//      "ServiceName": "BorrowService",
+//      "LoadBalancerOptions": {
+//        "Type": "RoundRobin"
+//      },
+//      "DownstreamScheme": "https"
+//    }
+//  ],
+//  "GlobalConfiguration": {
+//    "ServiceDiscoveryProvider": {
+//      "Host": "localhost",
+//      "Port": 8500,
+//      "Type": "Consul"
+//    },
+//    "BaseUrl": "https://localhost:5001"
+//  }
+//}
+
+
+{
+  "Routes": [
+    {
+      "DownstreamPathTemplate": "/api/Users/{everything}",
+      "UpstreamPathTemplate": "/Users/{everything}",
+      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+      "ServiceName": "UserService",
+      "LoadBalancerOptions": { "Type": "RoundRobin" },
+      "DownstreamScheme": "https"
+
+    },
+    {
+      "DownstreamPathTemplate": "/api/Book/{everything}",
+      "UpstreamPathTemplate": "/Book/{everything}",
+      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+      "ServiceName": "BookService",
+      "LoadBalancerOptions": { "Type": "RoundRobin" },
+      "DownstreamScheme": "https"
+    },
+    {
+      "DownstreamPathTemplate": "/api/Borrow/{everything}",
+      "UpstreamPathTemplate": "/Borrow/{everything}",
+      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+      "ServiceName": "BorrowService",
+      "LoadBalancerOptions": { "Type": "RoundRobin" },
+      "DownstreamScheme": "https"
+    },
+    {
+      "DownstreamPathTemplate": "/api/Auth/{everything}",
+      "UpstreamPathTemplate": "/Auth/{everything}",
+      "ServiceName": "UserService",
+      "UpstreamHttpMethod": [ "POST" ],
+      "DownstreamScheme": "https"
+    }
+  ],
+  "GlobalConfiguration": {
+    "ServiceDiscoveryProvider": {
+      "Host": "localhost",
+      "Port": 8500,
+      "Type": "Consul"
+    },
+    "BaseUrl": "https://localhost:5001"
+  }
+}
+

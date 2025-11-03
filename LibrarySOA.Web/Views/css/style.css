@@ -1,0 +1,131 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    background: linear-gradient(90deg, #667eea, #764ba2);
+    padding: 1rem 2rem;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-brand {
+    font-weight: 600;
+    font-size: 1.3rem;
+    color: #3d3fb6 !important;
+}
+
+.nav-link {
+    color: #764ba2 !important;
+    font-weight: 500;
+    transition: opacity 0.3s ease;
+}
+
+    .nav-link:hover {
+        opacity: 0.8;
+    }
+
+/* Card chung */
+.book-card {
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    padding: 1rem;
+}
+
+    .book-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    }
+
+/* Button chính */
+.btn-primary, .btn-success {
+    background: linear-gradient(90deg, #667eea, #764ba2);
+    border: none;
+    border-radius: 10px;
+    font-weight: 500;
+    padding: 0.6rem 1.2rem;
+    transition: all 0.3s ease;
+    color: #fff;
+}
+
+    .btn-primary:hover, .btn-success:hover {
+        background: linear-gradient(90deg, #5a67d8, #6b46c1);
+        transform: translateY(-2px);
+    }
+
+/* Tiêu đề */
+h2 {
+    color: #aaa8a8;
+    font-weight: 600;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Container chính */
+.container {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Bảng */
+.table {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+    .table th {
+        background-color: #764ba2;
+        color: #fff;
+        font-weight: 500;
+    }
+
+    .table td {
+        vertical-align: middle;
+    }
+
+.badge {
+    border-radius: 8px;
+    font-size: 0.9rem;
+    padding: 6px 10px;
+}
+
+/* Hiệu ứng hover dòng */
+.table-hover tbody tr:hover {
+    background-color: #f3f0ff;
+    transition: 0.2s ease;
+}
+
+/* Card tiêu đề */
+.card-title {
+    color: #764ba2;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+/* Author text */
+.card-text {
+    color: #6c757d;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        padding: 1rem;
+    }
+
+    .book-card {
+        border-radius: 15px;
+    }
+}

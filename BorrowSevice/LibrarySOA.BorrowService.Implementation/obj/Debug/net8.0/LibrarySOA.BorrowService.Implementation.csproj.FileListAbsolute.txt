@@ -1,0 +1,34 @@
+D:\Desktop\demosql2\SOA.NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\bin\Debug\net8.0\LibrarySOA.BorrowService.Implementation.deps.json
+D:\Desktop\demosql2\SOA.NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\bin\Debug\net8.0\LibrarySOA.BorrowService.Implementation.runtimeconfig.json
+D:\Desktop\demosql2\SOA.NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\bin\Debug\net8.0\LibrarySOA.BorrowService.Implementation.dll
+D:\Desktop\demosql2\SOA.NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\bin\Debug\net8.0\LibrarySOA.BorrowService.Implementation.pdb
+D:\Desktop\demosql2\SOA.NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\bin\Debug\net8.0\LibrarySOA.BorrowService.Contracts.dll
+D:\Desktop\demosql2\SOA.NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\bin\Debug\net8.0\LibrarySOA.BorrowService.Contracts.pdb
+D:\Desktop\demosql2\SOA.NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\obj\Debug\net8.0\LibrarySOA.BorrowService.Implementation.csproj.AssemblyReference.cache
+D:\Desktop\demosql2\SOA.NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\obj\Debug\net8.0\LibrarySOA.BorrowService.Implementation.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop\demosql2\SOA.NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\obj\Debug\net8.0\LibrarySOA.BorrowService.Implementation.AssemblyInfoInputs.cache
+D:\Desktop\demosql2\SOA.NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\obj\Debug\net8.0\LibrarySOA.BorrowService.Implementation.AssemblyInfo.cs
+D:\Desktop\demosql2\SOA.NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\obj\Debug\net8.0\LibrarySOA.BorrowService.Implementation.csproj.CoreCompileInputs.cache
+D:\Desktop\demosql2\SOA.NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\obj\Debug\net8.0\LibraryS.B9E1C838.Up2Date
+D:\Desktop\demosql2\SOA.NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\obj\Debug\net8.0\LibrarySOA.BorrowService.Implementation.dll
+D:\Desktop\demosql2\SOA.NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\obj\Debug\net8.0\refint\LibrarySOA.BorrowService.Implementation.dll
+D:\Desktop\demosql2\SOA.NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\obj\Debug\net8.0\LibrarySOA.BorrowService.Implementation.pdb
+D:\Desktop\demosql2\SOA.NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\obj\Debug\net8.0\LibrarySOA.BorrowService.Implementation.genruntimeconfig.cache
+D:\Desktop\demosql2\SOA.NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\obj\Debug\net8.0\ref\LibrarySOA.BorrowService.Implementation.dll
+C:\Users\Khoa\ASP NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\bin\Debug\net8.0\LibrarySOA.BorrowService.Implementation.deps.json
+C:\Users\Khoa\ASP NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\bin\Debug\net8.0\LibrarySOA.BorrowService.Implementation.runtimeconfig.json
+C:\Users\Khoa\ASP NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\bin\Debug\net8.0\LibrarySOA.BorrowService.Implementation.dll
+C:\Users\Khoa\ASP NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\bin\Debug\net8.0\LibrarySOA.BorrowService.Implementation.pdb
+C:\Users\Khoa\ASP NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\bin\Debug\net8.0\LibrarySOA.BorrowService.Contracts.dll
+C:\Users\Khoa\ASP NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\bin\Debug\net8.0\LibrarySOA.BorrowService.Contracts.pdb
+C:\Users\Khoa\ASP NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\obj\Debug\net8.0\LibrarySOA.BorrowService.Implementation.csproj.AssemblyReference.cache
+C:\Users\Khoa\ASP NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\obj\Debug\net8.0\LibrarySOA.BorrowService.Implementation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Khoa\ASP NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\obj\Debug\net8.0\LibrarySOA.BorrowService.Implementation.AssemblyInfoInputs.cache
+C:\Users\Khoa\ASP NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\obj\Debug\net8.0\LibrarySOA.BorrowService.Implementation.AssemblyInfo.cs
+C:\Users\Khoa\ASP NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\obj\Debug\net8.0\LibrarySOA.BorrowService.Implementation.csproj.CoreCompileInputs.cache
+C:\Users\Khoa\ASP NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\obj\Debug\net8.0\LibraryS.B9E1C838.Up2Date
+C:\Users\Khoa\ASP NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\obj\Debug\net8.0\LibrarySOA.BorrowService.Implementation.dll
+C:\Users\Khoa\ASP NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\obj\Debug\net8.0\refint\LibrarySOA.BorrowService.Implementation.dll
+C:\Users\Khoa\ASP NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\obj\Debug\net8.0\LibrarySOA.BorrowService.Implementation.pdb
+C:\Users\Khoa\ASP NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\obj\Debug\net8.0\LibrarySOA.BorrowService.Implementation.genruntimeconfig.cache
+C:\Users\Khoa\ASP NET\BorrowSevice\LibrarySOA.BorrowService.Implementation\obj\Debug\net8.0\ref\LibrarySOA.BorrowService.Implementation.dll

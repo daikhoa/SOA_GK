@@ -1,0 +1,6 @@
+@LibrarySOA.BookService.API_HostAddress = http://localhost:5197
+
+GET {{LibrarySOA.BookService.API_HostAddress}}/books/
+Accept: application/json
+
+###

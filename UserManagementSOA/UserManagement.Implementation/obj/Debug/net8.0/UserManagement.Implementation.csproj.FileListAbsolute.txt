@@ -1,0 +1,30 @@
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Implementation\bin\Debug\net8.0\UserManagement.Implementation.deps.json
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Implementation\bin\Debug\net8.0\UserManagement.Implementation.dll
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Implementation\bin\Debug\net8.0\UserManagement.Implementation.pdb
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Implementation\bin\Debug\net8.0\UserManagement.Contracts.dll
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Implementation\bin\Debug\net8.0\UserManagement.Contracts.pdb
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Implementation\obj\Debug\net8.0\UserManagement.Implementation.csproj.AssemblyReference.cache
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Implementation\obj\Debug\net8.0\UserManagement.Implementation.GeneratedMSBuildEditorConfig.editorconfig
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Implementation\obj\Debug\net8.0\UserManagement.Implementation.AssemblyInfoInputs.cache
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Implementation\obj\Debug\net8.0\UserManagement.Implementation.AssemblyInfo.cs
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Implementation\obj\Debug\net8.0\UserManagement.Implementation.csproj.CoreCompileInputs.cache
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Implementation\obj\Debug\net8.0\UserMana.950AEBC4.Up2Date
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Implementation\obj\Debug\net8.0\UserManagement.Implementation.dll
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Implementation\obj\Debug\net8.0\refint\UserManagement.Implementation.dll
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Implementation\obj\Debug\net8.0\UserManagement.Implementation.pdb
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Implementation\obj\Debug\net8.0\ref\UserManagement.Implementation.dll
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Implementation\bin\Debug\net8.0\UserManagement.Implementation.deps.json
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Implementation\bin\Debug\net8.0\UserManagement.Implementation.dll
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Implementation\bin\Debug\net8.0\UserManagement.Implementation.pdb
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Implementation\bin\Debug\net8.0\UserManagement.Contracts.dll
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Implementation\bin\Debug\net8.0\UserManagement.Contracts.pdb
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Implementation\obj\Debug\net8.0\UserManagement.Implementation.csproj.AssemblyReference.cache
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Implementation\obj\Debug\net8.0\UserManagement.Implementation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Implementation\obj\Debug\net8.0\UserManagement.Implementation.AssemblyInfoInputs.cache
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Implementation\obj\Debug\net8.0\UserManagement.Implementation.AssemblyInfo.cs
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Implementation\obj\Debug\net8.0\UserManagement.Implementation.csproj.CoreCompileInputs.cache
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Implementation\obj\Debug\net8.0\UserMana.950AEBC4.Up2Date
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Implementation\obj\Debug\net8.0\UserManagement.Implementation.dll
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Implementation\obj\Debug\net8.0\refint\UserManagement.Implementation.dll
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Implementation\obj\Debug\net8.0\UserManagement.Implementation.pdb
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Implementation\obj\Debug\net8.0\ref\UserManagement.Implementation.dll

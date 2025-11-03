@@ -1,0 +1,11 @@
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Contracts\bin\Debug\net8.0\LibrarySOA.BookService.Contracts.deps.json
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Contracts\bin\Debug\net8.0\LibrarySOA.BookService.Contracts.dll
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Contracts\bin\Debug\net8.0\LibrarySOA.BookService.Contracts.pdb
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Contracts\obj\Debug\net8.0\LibrarySOA.BookService.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Contracts\obj\Debug\net8.0\LibrarySOA.BookService.Contracts.AssemblyInfoInputs.cache
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Contracts\obj\Debug\net8.0\LibrarySOA.BookService.Contracts.AssemblyInfo.cs
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Contracts\obj\Debug\net8.0\LibrarySOA.BookService.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Contracts\obj\Debug\net8.0\LibrarySOA.BookService.Contracts.dll
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Contracts\obj\Debug\net8.0\refint\LibrarySOA.BookService.Contracts.dll
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Contracts\obj\Debug\net8.0\LibrarySOA.BookService.Contracts.pdb
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Contracts\obj\Debug\net8.0\ref\LibrarySOA.BookService.Contracts.dll

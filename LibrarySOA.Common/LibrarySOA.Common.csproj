@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<!-- Thư viện Consul để đăng ký/deregister service -->
+		<PackageReference Include="Consul" Version="1.7.14.9" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<!-- Framework ASP.NET Core để có WebApplication, IServer... -->
+		<FrameworkReference Include="Microsoft.AspNetCore.App" />
+	</ItemGroup>
+
+</Project>

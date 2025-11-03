@@ -1,0 +1,75 @@
+[
+  {
+    "ContainingType": "LibrarySOA.BorrowService.API.Controllers.BorrowController",
+    "Method": "GetAll",
+    "RelativePath": "api/Borrow",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LibrarySOA.BorrowService.API.Controllers.BorrowController",
+    "Method": "Create",
+    "RelativePath": "api/Borrow",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "borrow",
+        "Type": "LibrarySOA.BorrowService.Contracts.Models.Borrow",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LibrarySOA.BorrowService.API.Controllers.BorrowController",
+    "Method": "GetById",
+    "RelativePath": "api/Borrow/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LibrarySOA.BorrowService.API.Controllers.BorrowController",
+    "Method": "Update",
+    "RelativePath": "api/Borrow/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "borrow",
+        "Type": "LibrarySOA.BorrowService.Contracts.Models.Borrow",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LibrarySOA.BorrowService.API.Controllers.HealthController",
+    "Method": "Get",
+    "RelativePath": "health",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

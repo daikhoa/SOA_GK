@@ -1,0 +1,47 @@
+﻿@{
+    var username = Context.Session.GetString("Username");
+    var roles = (Context.Session.GetString("UserRoles") ?? "").Split(',', StringSplitOptions.RemoveEmptyEntries);
+    bool isAdmin = roles.Any(r => r.Equals("Admin", StringComparison.OrdinalIgnoreCase));
+}
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <title>Library SOA</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">📚 Library SOA</div>
+        <nav>
+            <a href="/Book">Sách</a>
+            <a href="/Borrow">Mượn</a>
+            @if (isAdmin)
+            {
+                <a href="/Book/Manage">Quản lý sách</a>
+                <a href="/Admin/Dashboard">Admin</a>
+            }
+
+            @if (string.IsNullOrEmpty(username))
+            {
+                <a href="/Auth/Login">Đăng nhập</a>
+                <a href="/Auth/Register">Đăng ký</a>
+            }
+            else
+            {
+                <span>Xin chào, @username!</span>
+                <a href="/Auth/Logout">Đăng xuất</a>
+            }
+        </nav>
+    </header>
+
+    <main class="content">
+        @RenderBody()
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 Library SOA </p>
+    </footer>
+</body>
+</html>

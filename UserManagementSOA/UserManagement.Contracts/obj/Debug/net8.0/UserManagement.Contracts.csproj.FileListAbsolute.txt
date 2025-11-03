@@ -1,0 +1,24 @@
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Contracts\bin\Debug\net8.0\UserManagement.Contracts.deps.json
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Contracts\bin\Debug\net8.0\UserManagement.Contracts.dll
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Contracts\bin\Debug\net8.0\UserManagement.Contracts.pdb
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Contracts\obj\Debug\net8.0\UserManagement.Contracts.csproj.AssemblyReference.cache
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Contracts\obj\Debug\net8.0\UserManagement.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Contracts\obj\Debug\net8.0\UserManagement.Contracts.AssemblyInfoInputs.cache
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Contracts\obj\Debug\net8.0\UserManagement.Contracts.AssemblyInfo.cs
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Contracts\obj\Debug\net8.0\UserManagement.Contracts.csproj.CoreCompileInputs.cache
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Contracts\obj\Debug\net8.0\UserManagement.Contracts.dll
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Contracts\obj\Debug\net8.0\refint\UserManagement.Contracts.dll
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Contracts\obj\Debug\net8.0\UserManagement.Contracts.pdb
+D:\MonHOC\soa\UserManagementSOA\UserManagement.Contracts\obj\Debug\net8.0\ref\UserManagement.Contracts.dll
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Contracts\bin\Debug\net8.0\UserManagement.Contracts.deps.json
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Contracts\bin\Debug\net8.0\UserManagement.Contracts.dll
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Contracts\bin\Debug\net8.0\UserManagement.Contracts.pdb
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Contracts\obj\Debug\net8.0\UserManagement.Contracts.csproj.AssemblyReference.cache
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Contracts\obj\Debug\net8.0\UserManagement.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Contracts\obj\Debug\net8.0\UserManagement.Contracts.AssemblyInfoInputs.cache
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Contracts\obj\Debug\net8.0\UserManagement.Contracts.AssemblyInfo.cs
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Contracts\obj\Debug\net8.0\UserManagement.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Contracts\obj\Debug\net8.0\UserManagement.Contracts.dll
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Contracts\obj\Debug\net8.0\refint\UserManagement.Contracts.dll
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Contracts\obj\Debug\net8.0\UserManagement.Contracts.pdb
+C:\Users\Khoa\ASP NET\UserManagementSOA\UserManagement.Contracts\obj\Debug\net8.0\ref\UserManagement.Contracts.dll

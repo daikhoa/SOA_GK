@@ -1,0 +1,17 @@
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Implementation\bin\Debug\net8.0\LibrarySOA.BookService.Implementation.deps.json
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Implementation\bin\Debug\net8.0\LibrarySOA.BookService.Implementation.runtimeconfig.json
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Implementation\bin\Debug\net8.0\LibrarySOA.BookService.Implementation.dll
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Implementation\bin\Debug\net8.0\LibrarySOA.BookService.Implementation.pdb
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Implementation\bin\Debug\net8.0\LibrarySOA.BookService.Contracts.dll
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Implementation\bin\Debug\net8.0\LibrarySOA.BookService.Contracts.pdb
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Implementation\obj\Debug\net8.0\LibrarySOA.BookService.Implementation.csproj.AssemblyReference.cache
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Implementation\obj\Debug\net8.0\LibrarySOA.BookService.Implementation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Implementation\obj\Debug\net8.0\LibrarySOA.BookService.Implementation.AssemblyInfoInputs.cache
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Implementation\obj\Debug\net8.0\LibrarySOA.BookService.Implementation.AssemblyInfo.cs
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Implementation\obj\Debug\net8.0\LibrarySOA.BookService.Implementation.csproj.CoreCompileInputs.cache
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Implementation\obj\Debug\net8.0\LibraryS.8BDB58DB.Up2Date
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Implementation\obj\Debug\net8.0\LibrarySOA.BookService.Implementation.dll
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Implementation\obj\Debug\net8.0\refint\LibrarySOA.BookService.Implementation.dll
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Implementation\obj\Debug\net8.0\LibrarySOA.BookService.Implementation.pdb
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Implementation\obj\Debug\net8.0\LibrarySOA.BookService.Implementation.genruntimeconfig.cache
+C:\Users\Khoa\ASP NET\LibrarySOA.BookService\LibrarySOA.BookService.Implementation\obj\Debug\net8.0\ref\LibrarySOA.BookService.Implementation.dll

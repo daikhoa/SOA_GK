@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "LibrarySOA.Web/1.0.0": {
+        "runtime": {
+          "LibrarySOA.Web.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LibrarySOA.Web/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "fICYRBYd7ZwerCrS14XzTycidaLJcuVnlPtyBP7lGzY=",
+  "Source": "LibrarySOA.BookService.API",
+  "BasePath": "_content/LibrarySOA.BookService.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

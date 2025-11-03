@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "hISvhWQxAE2VIPuEaaGbQ+WRSf7PgoorB/VjFcmNOAs=",
+  "Source": "LibrarySOA.BorrowService.API",
+  "BasePath": "_content/LibrarySOA.BorrowService.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

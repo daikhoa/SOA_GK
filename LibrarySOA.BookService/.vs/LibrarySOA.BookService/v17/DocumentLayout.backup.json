@@ -1,0 +1,227 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Khoa\\ASP NET\\LibrarySOA.BookService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC15397-6C8E-433A-8CA2-634405915073}|LibrarySOA.BookService.Implementation\\LibrarySOA.BookService.Implementation.csproj|c:\\users\\khoa\\asp net\\librarysoa.bookservice\\librarysoa.bookservice.implementation\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC15397-6C8E-433A-8CA2-634405915073}|LibrarySOA.BookService.Implementation\\LibrarySOA.BookService.Implementation.csproj|solutionrelative:librarysoa.bookservice.implementation\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC15397-6C8E-433A-8CA2-634405915073}|LibrarySOA.BookService.Implementation\\LibrarySOA.BookService.Implementation.csproj|c:\\users\\khoa\\asp net\\librarysoa.bookservice\\librarysoa.bookservice.implementation\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC15397-6C8E-433A-8CA2-634405915073}|LibrarySOA.BookService.Implementation\\LibrarySOA.BookService.Implementation.csproj|solutionrelative:librarysoa.bookservice.implementation\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC15397-6C8E-433A-8CA2-634405915073}|LibrarySOA.BookService.Implementation\\LibrarySOA.BookService.Implementation.csproj|c:\\users\\khoa\\asp net\\librarysoa.bookservice\\librarysoa.bookservice.implementation\\migrations\\20251020065507_initdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC15397-6C8E-433A-8CA2-634405915073}|LibrarySOA.BookService.Implementation\\LibrarySOA.BookService.Implementation.csproj|solutionrelative:librarysoa.bookservice.implementation\\migrations\\20251020065507_initdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC15397-6C8E-433A-8CA2-634405915073}|LibrarySOA.BookService.Implementation\\LibrarySOA.BookService.Implementation.csproj|c:\\users\\khoa\\asp net\\librarysoa.bookservice\\librarysoa.bookservice.implementation\\librarysoa.bookservice.implementation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EEC15397-6C8E-433A-8CA2-634405915073}|LibrarySOA.BookService.Implementation\\LibrarySOA.BookService.Implementation.csproj|solutionrelative:librarysoa.bookservice.implementation\\librarysoa.bookservice.implementation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{306ABB3B-93A3-4A8F-95DB-3AAC38638ADA}|LibrarySOA.BookService.Contracts\\LibrarySOA.BookService.Contracts.csproj|c:\\users\\khoa\\asp net\\librarysoa.bookservice\\librarysoa.bookservice.contracts\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{306ABB3B-93A3-4A8F-95DB-3AAC38638ADA}|LibrarySOA.BookService.Contracts\\LibrarySOA.BookService.Contracts.csproj|solutionrelative:librarysoa.bookservice.contracts\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F8D1D37-CD6F-4D1A-94C8-B54C0398D067}|LibrarySOA.BookService.API\\LibrarySOA.BookService.API.csproj|c:\\users\\khoa\\asp net\\librarysoa.bookservice\\librarysoa.bookservice.api\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F8D1D37-CD6F-4D1A-94C8-B54C0398D067}|LibrarySOA.BookService.API\\LibrarySOA.BookService.API.csproj|solutionrelative:librarysoa.bookservice.api\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F8D1D37-CD6F-4D1A-94C8-B54C0398D067}|LibrarySOA.BookService.API\\LibrarySOA.BookService.API.csproj|c:\\users\\khoa\\asp net\\librarysoa.bookservice\\librarysoa.bookservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F8D1D37-CD6F-4D1A-94C8-B54C0398D067}|LibrarySOA.BookService.API\\LibrarySOA.BookService.API.csproj|solutionrelative:librarysoa.bookservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{306ABB3B-93A3-4A8F-95DB-3AAC38638ADA}|LibrarySOA.BookService.Contracts\\LibrarySOA.BookService.Contracts.csproj|c:\\users\\khoa\\asp net\\librarysoa.bookservice\\librarysoa.bookservice.contracts\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{306ABB3B-93A3-4A8F-95DB-3AAC38638ADA}|LibrarySOA.BookService.Contracts\\LibrarySOA.BookService.Contracts.csproj|solutionrelative:librarysoa.bookservice.contracts\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC15397-6C8E-433A-8CA2-634405915073}|LibrarySOA.BookService.Implementation\\LibrarySOA.BookService.Implementation.csproj|c:\\users\\khoa\\asp net\\librarysoa.bookservice\\librarysoa.bookservice.implementation\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC15397-6C8E-433A-8CA2-634405915073}|LibrarySOA.BookService.Implementation\\LibrarySOA.BookService.Implementation.csproj|solutionrelative:librarysoa.bookservice.implementation\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F8D1D37-CD6F-4D1A-94C8-B54C0398D067}|LibrarySOA.BookService.API\\LibrarySOA.BookService.API.csproj|c:\\users\\khoa\\asp net\\librarysoa.bookservice\\librarysoa.bookservice.api\\librarysoa.bookservice.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8F8D1D37-CD6F-4D1A-94C8-B54C0398D067}|LibrarySOA.BookService.API\\LibrarySOA.BookService.API.csproj|solutionrelative:librarysoa.bookservice.api\\librarysoa.bookservice.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{306ABB3B-93A3-4A8F-95DB-3AAC38638ADA}|LibrarySOA.BookService.Contracts\\LibrarySOA.BookService.Contracts.csproj|c:\\users\\khoa\\asp net\\librarysoa.bookservice\\librarysoa.bookservice.contracts\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{306ABB3B-93A3-4A8F-95DB-3AAC38638ADA}|LibrarySOA.BookService.Contracts\\LibrarySOA.BookService.Contracts.csproj|solutionrelative:librarysoa.bookservice.contracts\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LibrarySOA.BookService.API.csproj",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\LibrarySOA.BookService\\LibrarySOA.BookService.API\\LibrarySOA.BookService.API.csproj",
+              "RelativeDocumentMoniker": "LibrarySOA.BookService.API\\LibrarySOA.BookService.API.csproj",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\LibrarySOA.BookService\\LibrarySOA.BookService.API\\LibrarySOA.BookService.API.csproj",
+              "RelativeToolTip": "LibrarySOA.BookService.API\\LibrarySOA.BookService.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-20T06:39:43.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\LibrarySOA.BookService\\LibrarySOA.BookService.API\\Program.cs",
+              "RelativeDocumentMoniker": "LibrarySOA.BookService.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\LibrarySOA.BookService\\LibrarySOA.BookService.API\\Program.cs",
+              "RelativeToolTip": "LibrarySOA.BookService.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T06:38:26.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IBookService.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\LibrarySOA.BookService\\LibrarySOA.BookService.Contracts\\IBookService.cs",
+              "RelativeDocumentMoniker": "LibrarySOA.BookService.Contracts\\IBookService.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\LibrarySOA.BookService\\LibrarySOA.BookService.Contracts\\IBookService.cs",
+              "RelativeToolTip": "LibrarySOA.BookService.Contracts\\IBookService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T06:35:11.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\LibrarySOA.BookService\\LibrarySOA.BookService.Implementation\\BookService.cs",
+              "RelativeDocumentMoniker": "LibrarySOA.BookService.Implementation\\BookService.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\LibrarySOA.BookService\\LibrarySOA.BookService.Implementation\\BookService.cs",
+              "RelativeToolTip": "LibrarySOA.BookService.Implementation\\BookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T06:35:43.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20251020065507_InitDb.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\LibrarySOA.BookService\\LibrarySOA.BookService.Implementation\\Migrations\\20251020065507_InitDb.cs",
+              "RelativeDocumentMoniker": "LibrarySOA.BookService.Implementation\\Migrations\\20251020065507_InitDb.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\LibrarySOA.BookService\\LibrarySOA.BookService.Implementation\\Migrations\\20251020065507_InitDb.cs",
+              "RelativeToolTip": "LibrarySOA.BookService.Implementation\\Migrations\\20251020065507_InitDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T06:55:07.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LibraryContext.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\LibrarySOA.BookService\\LibrarySOA.BookService.Implementation\\LibraryContext.cs",
+              "RelativeDocumentMoniker": "LibrarySOA.BookService.Implementation\\LibraryContext.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\LibrarySOA.BookService\\LibrarySOA.BookService.Implementation\\LibraryContext.cs",
+              "RelativeToolTip": "LibrarySOA.BookService.Implementation\\LibraryContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T06:47:26.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LibrarySOA.BookService.Implementation.csproj",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\LibrarySOA.BookService\\LibrarySOA.BookService.Implementation\\LibrarySOA.BookService.Implementation.csproj",
+              "RelativeDocumentMoniker": "LibrarySOA.BookService.Implementation\\LibrarySOA.BookService.Implementation.csproj",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\LibrarySOA.BookService\\LibrarySOA.BookService.Implementation\\LibrarySOA.BookService.Implementation.csproj",
+              "RelativeToolTip": "LibrarySOA.BookService.Implementation\\LibrarySOA.BookService.Implementation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-20T14:17:06.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\LibrarySOA.BookService\\LibrarySOA.BookService.API\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "LibrarySOA.BookService.API\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\LibrarySOA.BookService\\LibrarySOA.BookService.API\\Controllers\\BookController.cs",
+              "RelativeToolTip": "LibrarySOA.BookService.API\\Controllers\\BookController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAowD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T06:37:43.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\LibrarySOA.BookService\\LibrarySOA.BookService.Contracts\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "LibrarySOA.BookService.Contracts\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\LibrarySOA.BookService\\LibrarySOA.BookService.Contracts\\Models\\Book.cs",
+              "RelativeToolTip": "LibrarySOA.BookService.Contracts\\Models\\Book.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAUwAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T06:32:16.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\LibrarySOA.BookService\\LibrarySOA.BookService.Implementation\\Class1.cs",
+              "RelativeDocumentMoniker": "LibrarySOA.BookService.Implementation\\Class1.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\LibrarySOA.BookService\\LibrarySOA.BookService.Implementation\\Class1.cs",
+              "RelativeToolTip": "LibrarySOA.BookService.Implementation\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T06:25:58.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Khoa\\ASP NET\\LibrarySOA.BookService\\LibrarySOA.BookService.Contracts\\Class1.cs",
+              "RelativeDocumentMoniker": "LibrarySOA.BookService.Contracts\\Class1.cs",
+              "ToolTip": "C:\\Users\\Khoa\\ASP NET\\LibrarySOA.BookService\\LibrarySOA.BookService.Contracts\\Class1.cs",
+              "RelativeToolTip": "LibrarySOA.BookService.Contracts\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T06:25:27.574Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
